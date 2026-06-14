@@ -1,0 +1,17 @@
+# Build
+bin/
+obj/
+
+# VS / Rider
+.vs/
+*.user
+*.suo
+
+# Secretos y configuración local
+appsettings.Development.json
+
+# Docker
+.dockerignore
+
+# macOS
+.DS_Store
